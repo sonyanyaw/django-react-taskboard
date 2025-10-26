@@ -1,0 +1,41 @@
+.task-summary {
+    display: grid;
+    width: 800px;
+
+    padding: 10px 20px 30px 20px;
+
+    border-radius: 18px;
+    background-color: rgba(240, 240, 240, 0.544);
+}
+
+.summary-blocks {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 25px;
+    
+}
+
+.summary-item {
+    // height: 100px;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: rgb(210, 231, 234);
+
+    cursor: pointer;
+
+    p {
+        color: rgb(177, 177, 177);
+        margin: 5px 0;
+    }
+
+    span {
+        font-size: 15pt;
+        font-weight: 700;
+        margin: 7px 0;
+    }
+}
+
+.summary-item-icon {
+    // width: 35px;
+    height: 35px;
+}

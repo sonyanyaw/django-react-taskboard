@@ -1,0 +1,44 @@
+.tasks-board {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 10px;
+
+    box-sizing: border-box;
+    margin-top: 20px;
+    background-color: rgba(240, 240, 240, 0.544);
+    border-radius: 8px;
+    padding: 0 20px 20px 20px;
+}
+
+.tasks-block {
+    min-height: 100px;
+    box-sizing: border-box;
+    padding: 0 0 0 20px;
+}
+
+.list-block-todo,
+.list-block-in_progress {
+    // height: 1vh;
+    min-height: 100px;
+    border-right: 1px rgba(179, 179, 179, 0.485) solid;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+
+.todo-list, .inprogress-list {
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.task,
+.empty-list-placeholder {
+    height: 40px;
+    align-content: center;
+    // margin-right: 20px;   
+}
+
+.task:hover {
+    background-color: aliceblue;
+
+    cursor: pointer;
+}
